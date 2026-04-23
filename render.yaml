@@ -29,9 +29,9 @@ services:
       - key: JWT_REFRESH_EXPIRES_IN
         value: 7d
       - key: INTERNAL_API_SECRET
-        generateValue: true
+        sync: false
       - key: FRONTEND_URL
-        value: https://red-data-website-main.vercel.app
+        sync: false
       - key: CLOUDINARY_CLOUD_NAME
         sync: false
       - key: CLOUDINARY_API_KEY

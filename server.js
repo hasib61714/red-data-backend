@@ -53,7 +53,9 @@ app.use('/api/admin/site-settings', require('./routes/adminSiteSettings'))
 app.use('/api/site-settings', require('./routes/siteSettings'))
 app.use('/api/how-it-works',  require('./routes/howItWorks'))
 app.use('/api/why-us',        require('./routes/whyUs'))
+app.use('/api/tariffs',       require('./routes/tariffs'))
 app.use('/api/admin/tariffs', require('./routes/adminTariffs'))
+app.use('/api/admin/video-section', require('./routes/adminVideoSection'))
 app.use('/api/activity-logs', require('./routes/activityLogs'))
 
 // ── Health check ──────────────────────────────────────────────────────────────
